@@ -55,7 +55,7 @@
           "count": 5
         },
         "videos": {
-          "apply": true,
+          "apply": false,
           "count": 4
         }
       },
@@ -68,14 +68,14 @@
         "count": 8
       },
       "videos": {
-        "apply": true,
+        "apply": false,
         "count": 4
       }
     },
     "hidecardsendscreens": false,
     "hidechat": false,
     "hidecomments": false,
-    "hiderelated": true,
+    "hiderelated": false,
     "hideshorts": true,
     "ignoreplaylists": true,
     "ignorepopupplayer": true,
@@ -94,7 +94,7 @@
     "qualityembedsfullscreen": "hd1080",
     "qualityplaylists": "hd1080",
     "qualityplaylistsfullscreen": "hd1080",
-    "qualityvideos": "hd1440",
+    "qualityvideos": "hd1080",
     "qualityvideosfullscreen": "hd1080",
     "reload": false,
     "reversemousewheeldirection": false,
